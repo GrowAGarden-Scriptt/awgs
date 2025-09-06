@@ -1,0 +1,45 @@
+-- Script Hub
+-- Made by Azaleaa (Azaleaaa)
+
+-- Services
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+local TweenService = game:GetService("TweenService")
+
+-- GUI Setup
+local ScreenGui = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local Title = Instance.new("TextLabel")
+local TabEgg = Instance.new("TextButton")
+local TabCredits = Instance.new("TextButton")
+local EggFrame = Instance.new("Frame")
+local SkipButton = Instance.new("TextButton")
+local CreditsFrame = Instance.new("Frame")
+local CreditsLabel = Instance.new("TextLabel")
+local UICorner = Instance.new("UICorner")
+local UIStroke = Instance.new("UIStroke")
+local UIGradient = Instance.new("UIGradient")
+
+-- Parent GUI
+ScreenGui.Parent = game.CoreGui
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+-- MainFrame
+MainFrame.Parent = ScreenGui
+MainFrame.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+MainFrame.Size = UDim2.new(0, 350, 0, 250)
+MainFrame.Position = UDim2.new(0.3, 0, 0.3, 0)
+MainFrame.Active = true
+MainFrame.Draggable = true
+
+-- Rounded corners
+UICorner.Parent = MainFrame
+UICorner.CornerRadius = UDim.new(0, 12)
+
+-- Outline
+UIStroke.Parent = MainFrame
+UIStroke.Thickness = 2
+UIStroke.Color = Color3.fromRGB(0, 255, 0)
+
+-- Gradient background
+UIGradient
